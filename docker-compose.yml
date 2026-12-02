@@ -1,0 +1,10 @@
+services:
+  app:
+    image: diygod/rsshub:2026-12-01
+    restart: unless-stopped
+    ports:
+      - "35532:1200"
+    volumes:
+      - ./app-data:./app-data:/data
+    security_opt:
+      - no-new-privileges:true
